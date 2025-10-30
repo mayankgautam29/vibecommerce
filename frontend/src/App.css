@@ -1,0 +1,213 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top left, #141414, #0b0b0b);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background: rgba(25, 25, 25, 0.85);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.cart-btn {
+  background: linear-gradient(90deg, #9333ea, #7e22ce);
+  border: none;
+  border-radius: 40px;
+  padding: 10px 20px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(147, 51, 234, 0.4);
+}
+.cart-btn:hover {
+  background: linear-gradient(90deg, #a855f7, #9333ea);
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.card {
+  background: rgba(30, 30, 32, 0.85);
+  border-radius: 15px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(147, 51, 234, 0.15);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(147, 51, 234, 0.3);
+}
+.img-wrap {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+}
+.img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+.img-wrap img:hover {
+  transform: scale(1.07);
+}
+.card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+.add-btn {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+  box-shadow: 0 0 8px rgba(22, 163, 74, 0.3);
+}
+.add-btn:hover {
+  background: linear-gradient(90deg, #4ade80, #22c55e);
+  transform: scale(1.05);
+}
+
+.desc {
+  color: #bbb;
+  font-size: 0.9rem;
+  height: 40px;
+  overflow: hidden;
+}
+
+.cart {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 380px;
+  height: 100%;
+  background: rgba(20, 20, 20, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: -6px 0 20px rgba(0, 0, 0, 0.4);
+  padding: 1.5rem;
+  overflow-y: auto;
+  animation: slideIn 0.3s ease-out;
+  border-left: 1px solid rgba(147, 51, 234, 0.3);
+}
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.cart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.close-btn {
+  background: transparent;
+  border: none;
+  color: #bbb;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.close-btn:hover {
+  color: #fff;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(40, 40, 45, 0.9);
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  margin: 0.6rem 0;
+  font-size: 0.9rem;
+}
+
+.qty-controls button {
+  background: linear-gradient(90deg, #9333ea, #7e22ce);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  margin: 0 3px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.qty-controls button:hover {
+  background: linear-gradient(90deg, #a855f7, #9333ea);
+  transform: scale(1.1);
+}
+
+.cart-footer {
+  margin-top: 1rem;
+}
+.cart-footer form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+.cart-footer input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #0f0f10;
+  color: #fff;
+}
+.checkout-btn {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  border: none;
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+.checkout-btn:hover {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  transform: translateY(-2px);
+}
+
+.receipt {
+  background: rgba(15, 15, 15, 0.8);
+  border: 1px solid rgba(100, 100, 255, 0.2);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.2);
+}
+
+.empty {
+  text-align: center;
+  color: #aaa;
+  margin-top: 2rem;
+}
